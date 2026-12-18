@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Asistente TV</string>
+    <string name="descripcion_servicio">Permite que el asistente de voz de tu celular lea la pantalla de la tele y la controle: abrir apps, buscar, elegir con n\u00FAmeros y m\u00E1s.</string>
+</resources>
